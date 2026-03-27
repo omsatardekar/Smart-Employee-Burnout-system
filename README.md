@@ -4,7 +4,7 @@ The **Smart Employee Burnout Detection and Prevention System** is a professional
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 - **Real-time Burnout Detection:** Sophisticated algorithms to identify employees at risk of burnout based on workload and feedback.
 - **Role-Based Dashboards:** Tailored interfaces for Employees, Managers, and HR personnel.
@@ -15,7 +15,7 @@ The **Smart Employee Burnout Detection and Prevention System** is a professional
 
 ---
 
-## 👥 Roles and Responsibilities
+## Roles and Responsibilities
 
 ### 1. **Employee**
 *   **Work Logging:** Log daily tasks and hours worked to track productivity and workload.
@@ -34,7 +34,7 @@ The **Smart Employee Burnout Detection and Prevention System** is a professional
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 | Layer | Technology |
 | :--- | :--- |
@@ -46,7 +46,7 @@ The **Smart Employee Burnout Detection and Prevention System** is a professional
 
 ---
 
-## ⚙️ Installation and Setup
+## Installation and Setup
 
 ### 1. Prerequisites
 - Node.js (v16.x or higher)
@@ -98,12 +98,12 @@ cd Smart-Employee-Burnout-system
 
 ---
 
-## 📬 Contact Information
+## Contact Information
 
 For any queries, suggestions, or feedback, please contact:
 
 **Omkar Satardekar**
-📧 **Email:** [omkarsatardekar4002@gmail.com](mailto:omkarsatardekar4002@gmail.com)
+**Email:** [omkarsatardekar4002@gmail.com](mailto:omkarsatardekar4002@gmail.com)
 🔗 **Github:** [omsatardekar](https://github.com/omsatardekar)
 
 ---
